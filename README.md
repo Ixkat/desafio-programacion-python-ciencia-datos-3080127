@@ -15,6 +15,44 @@ Este repositorio tiene ramas (branches) para cada uno de los vídeos del curso. 
 ## Ramas
 Las ramas están estructuradas para corresponder a los vídeos del curso. La convención de nomenclatura es Capítulo#_Vídeo#. Por ejemplo, la rama denominada `02_03` corresponde al segundo capítulo y al tercer vídeo de ese capítulo. Algunas ramas tendrán un estado inicial y otro final. Están marcadas con las letras i («inicio») y f («fin»). La branch i tiene el mismo código que al principio del vídeo. La branch f tiene el mismo código que al final del vídeo. Por ejemplo, la rama denominada 02_03_i corresponde al tercer desafío del segundo capítulo con el estado inicial y 02_03_f contiene la solución. La rama master tiene el estado final del código que aparece en el curso.
 
+1. Limpieza de Datos:
+* 01_01 ¿Cuántos datos faltantes tenemos?
+* 01_02 Eliminar las columnas con datos faltantes
+* 01_03 Eliminar las filas con datos faltantes
+* 01_04 Verificar cuantos registros duplicadas existen
+* 01_05 Eliminar registros duplicados
+* 01_06 Rellenar los datos faltantes con un valor – imputación
+* 01_07 Rellenar los datos faltantes con un modelo de regresión Lineal
+
+2. Procedimiento y análisis de datos:
+* 02_01 Correlación entre dos variables
+* 02_02 Calcular la media (promedio) para cada columna
+* 02_03 Obtener el mínimo, máximo, desviación estándar y varianza de un dataframe
+* 02_04 Normalizar las columnas de un dataframe
+* 02_05 Agregar un registro a un dataframe
+* 02_06 Eliminar encabezados, convertir los datos a flotantes
+* 02_07 Extraer los nombres de las columnas que sean de tipo numérico
+* 02_08 Extraiga filas que cumplan con un criterio
+* 02_09 Extraer los registros más altos
+* 02_10 Cambiar el orden de las columnas en un dataframe
+
+3. Técnicas de agrupamiento: 
+* 03_01 Agrupación Mean-Shift
+* 03_02 Agrupamiento de K-means
+* 03_03 Agrupación jerárquica
+* 03_04 Agrupamiento DBSCAN
+
+4. Modelos de aprendizaje automático (Machine Learning):
+* 04_01 Regresión lineal
+* 04_02 Regresión lineal múltiple
+* 04_03 Regresión logística
+* 04_04 Arboles de decisión (Decision Tree Classifier)
+* 04_05 Bosques aleatorio Clasificación (Random forests)
+* 04_06 Detección de valores atípicos (Local Outlier Factor)
+* 04_07 Bosques de aislamiento (Isolation Forest)
+* 04_08 Aumento de gradiente (Gradient Boosting)
+* 04_09 Bayesiano ingenuo multinomial (MultinomialNB)
+
 ## Instalación
 Este curso está integrado con GitHub Codespaces, un entorno de desarrollo instantáneo alojado en la nube que ofrece toda la funcionalidad de tu IDE favorito sin tener que configurar una máquina local. Con Codespaces puedes practicar en cualquier lugar y desde cualquier dispositivo, de modo que no necesitas instalar ninguna otra herramienta. Aprende a dar los primeros pasos con el vídeo “Cómo usar GitHub Codespaces con este curso”.   
 
